@@ -29,6 +29,7 @@ The application processes log metrics via an interactive terminal menu:
 LP_ProjetoFinal/
 │   Main.py
 │   README.md
+│   LEIAME.md
 │
 ├───Backups/          # Auto-generated backup files (Duplicates use '-n' tracking)
 ├───Buscas/           # Exported text files of search results (DD-MM-YYYY_Function.txt)

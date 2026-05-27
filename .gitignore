@@ -1,3 +1,6 @@
+*.env
+**/.vscode/
+
 # Python bytecode (compiled files)
 **/__pycache__/
 *.pyc

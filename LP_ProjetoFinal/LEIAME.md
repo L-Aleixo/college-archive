@@ -29,6 +29,7 @@ A aplicação processa métricas de log por meio de um menu interativo no termin
 LP_ProjetoFinal/
 │   Main.py
 │   README.md
+│   LEIAME.md
 │
 ├───Backups/          # Arquivos de backup gerados automaticamente (Duplicatas usam o rastreamento '-n')
 ├───Buscas/           # Arquivos de texto exportados dos resultados de busca (DD-MM-YYYY_Function.txt)

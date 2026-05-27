@@ -1,0 +1,13 @@
+*.env
+**/.vscode/
+
+# Python bytecode (compiled files)
+**/__pycache__/
+*.pyc
+
+# Local output files
+Backups/*.txt
+Buscas/*.txt
+
+# Local run histories
+LP_ProjetoFinal/Logs/historico.txt
