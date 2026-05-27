@@ -1,0 +1,10 @@
+# Python bytecode (compiled files)
+**/__pycache__/
+*.pyc
+
+# Local output files
+LP_ProjetoFinal/Backups/*.txt
+LP_ProjetoFinal/Buscas/*.txt
+
+# Local run histories
+LP_ProjetoFinal/Logs/historico.txt
